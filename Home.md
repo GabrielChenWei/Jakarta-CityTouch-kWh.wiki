@@ -33,8 +33,8 @@ End Sub
 ```
 
 ### Setup
-* Fix the output from CityTouch by standard query cross 5 sites: 
- * 
+* Fix the output from CityTouch by standard query cross 5 sites: [[Standard-CityTouch-kWh-query|Standard-CityTouch-kWh-query]]
+
 * Pre-add blank Sheets("Input") manually as a placeholder for daily energy report 
      * :o: ? Wanna make it for all sites or just one site? 
 * Pre-add blank Sheets("Temp") manually as temporary process data placeholder
