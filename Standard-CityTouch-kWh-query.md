@@ -1,4 +1,4 @@
-Applied sites: Pusat, Selatan, ~~Utara~~, ~~Barat~~,~~Timur~~
+Applied sites: Pusat, Selatan, Utara, ~~Barat~~,~~Timur~~
 
 ---------------------------------------------------------------
 Name of query: ''%All lums kWh export%''
